@@ -1,0 +1,94 @@
+{
+  "id": "reading",
+  "title": "Reading",
+  "emoji": "📖",
+  "color": "#ff6b9d",
+  "skills": [
+    {
+      "id": "reading.letters.upper",
+      "title": "Big Letters",
+      "ageBand": "2-3",
+      "prerequisites": [],
+      "framework": "CCSS.ELA.RF.K.1.D (uppercase recognition)",
+      "activityType": "letter-find",
+      "case": "upper",
+      "letters": "ABCDEFGHIJKLMNOPRSTW",
+      "levels": [
+        { "pool": "ABCMOST", "optionCount": 3 },
+        { "pool": "ABCDEFGHIJKLM", "optionCount": 4 },
+        { "pool": "ABCDEFGHIJKLMNOPRSTW", "optionCount": 4 }
+      ]
+    },
+    {
+      "id": "reading.letters.lower",
+      "title": "Little Letters",
+      "ageBand": "2-3",
+      "prerequisites": ["reading.letters.upper"],
+      "framework": "CCSS.ELA.RF.K.1.D (lowercase recognition)",
+      "activityType": "letter-find",
+      "case": "lower",
+      "letters": "abcdefghijklmnoprstw",
+      "levels": [
+        { "pool": "abcmost", "optionCount": 3 },
+        { "pool": "abcdefghijklm", "optionCount": 4 },
+        { "pool": "abcdefghijklmnoprstw", "optionCount": 4 }
+      ]
+    },
+    {
+      "id": "reading.sounds.initial",
+      "title": "Letter Sounds",
+      "ageBand": "4-5",
+      "prerequisites": ["reading.letters.upper"],
+      "framework": "CCSS.ELA.RF.K.3.A (phonics) · phonemic awareness",
+      "activityType": "letter-sound",
+      "pairs": [
+        { "letter": "B", "sound": "buh", "word": "ball", "emoji": "⚽" },
+        { "letter": "C", "sound": "kuh", "word": "cat", "emoji": "🐱" },
+        { "letter": "D", "sound": "duh", "word": "dog", "emoji": "🐶" },
+        { "letter": "F", "sound": "fff", "word": "fish", "emoji": "🐟" },
+        { "letter": "M", "sound": "mmm", "word": "moon", "emoji": "🌙" },
+        { "letter": "S", "sound": "sss", "word": "sun", "emoji": "☀️" },
+        { "letter": "T", "sound": "tuh", "word": "top", "emoji": "🔝" },
+        { "letter": "P", "sound": "puh", "word": "pig", "emoji": "🐷" }
+      ],
+      "levels": [
+        { "optionCount": 2 },
+        { "optionCount": 3 },
+        { "optionCount": 4 }
+      ]
+    },
+    {
+      "id": "reading.sightwords.1",
+      "title": "Sight Words",
+      "ageBand": "4-5",
+      "prerequisites": ["reading.letters.lower"],
+      "framework": "Dolch pre-primer sight words",
+      "activityType": "sight-word",
+      "words": ["the", "and", "go", "see", "you", "is", "me", "we", "my", "to"],
+      "levels": [
+        { "optionCount": 2 },
+        { "optionCount": 3 },
+        { "optionCount": 4 }
+      ]
+    },
+    {
+      "id": "reading.rhyme",
+      "title": "Rhyming Words",
+      "ageBand": "4-5",
+      "prerequisites": ["reading.sounds.initial"],
+      "framework": "CCSS.ELA.RF.K.2.A (phonemic awareness · rhyme)",
+      "activityType": "rhyme",
+      "groups": [
+        { "rhyme": "at", "words": [["cat", "🐱"], ["hat", "🎩"], ["bat", "🦇"]] },
+        { "rhyme": "og", "words": [["dog", "🐶"], ["log", "🪵"], ["frog", "🐸"]] },
+        { "rhyme": "un", "words": [["sun", "☀️"], ["bun", "🍞"], ["run", "🏃"]] },
+        { "rhyme": "ar", "words": [["car", "🚗"], ["star", "⭐"], ["jar", "🫙"]] }
+      ],
+      "levels": [
+        { "optionCount": 2 },
+        { "optionCount": 3 },
+        { "optionCount": 3 }
+      ]
+    }
+  ]
+}

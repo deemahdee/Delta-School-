@@ -1,0 +1,105 @@
+{
+  "id": "math",
+  "title": "Math",
+  "emoji": "🔢",
+  "color": "#9b6bff",
+  "skills": [
+    {
+      "id": "math.count.1-3",
+      "title": "Counting 1 to 3",
+      "ageBand": "2-3",
+      "prerequisites": [],
+      "framework": "CCSS.MATH.K.CC.B.4 · NAEYC number sense",
+      "activityType": "count",
+      "items": ["🍎", "🐥", "⭐", "🐠", "🎈"],
+      "levels": [
+        { "range": [1, 3], "optionCount": 3 },
+        { "range": [1, 3], "optionCount": 4 },
+        { "range": [2, 3], "optionCount": 4 }
+      ]
+    },
+    {
+      "id": "math.count.1-5",
+      "title": "Counting 1 to 5",
+      "ageBand": "2-3",
+      "prerequisites": ["math.count.1-3"],
+      "framework": "CCSS.MATH.K.CC.B.4",
+      "activityType": "count",
+      "items": ["🍎", "🐥", "⭐", "🐠", "🎈", "🌸"],
+      "levels": [
+        { "range": [1, 5], "optionCount": 3 },
+        { "range": [2, 5], "optionCount": 4 },
+        { "range": [3, 5], "optionCount": 5 }
+      ]
+    },
+    {
+      "id": "math.count.1-10",
+      "title": "Counting 1 to 10",
+      "ageBand": "4-5",
+      "prerequisites": ["math.count.1-5"],
+      "framework": "CCSS.MATH.K.CC.B.5",
+      "activityType": "count",
+      "items": ["🍎", "🐥", "⭐", "🐠", "🎈", "🌸", "🦋"],
+      "levels": [
+        { "range": [4, 7], "optionCount": 4 },
+        { "range": [5, 10], "optionCount": 4 },
+        { "range": [6, 10], "optionCount": 5 }
+      ]
+    },
+    {
+      "id": "math.shapes.basic",
+      "title": "Shapes",
+      "ageBand": "2-3",
+      "prerequisites": [],
+      "framework": "CCSS.MATH.K.G.A.2 · NAEYC spatial sense",
+      "activityType": "shape-match",
+      "levels": [
+        { "shapes": ["circle", "square", "triangle"], "optionCount": 3 },
+        { "shapes": ["circle", "square", "triangle", "star"], "optionCount": 4 },
+        { "shapes": ["circle", "square", "triangle", "star", "heart"], "optionCount": 4 }
+      ]
+    },
+    {
+      "id": "math.patterns.ab",
+      "title": "Patterns",
+      "ageBand": "4-5",
+      "prerequisites": ["math.shapes.basic"],
+      "framework": "NAEYC algebraic thinking (patterning)",
+      "activityType": "pattern",
+      "units": ["🔴", "🔵", "🟡", "🟢"],
+      "levels": [
+        { "kind": "AB", "optionCount": 2 },
+        { "kind": "ABB", "optionCount": 3 },
+        { "kind": "ABC", "optionCount": 3 }
+      ]
+    },
+    {
+      "id": "math.compare.more",
+      "title": "More or Less",
+      "ageBand": "4-5",
+      "prerequisites": ["math.count.1-5"],
+      "framework": "CCSS.MATH.K.CC.C.6",
+      "activityType": "compare",
+      "items": ["🍓", "🐶", "🚗", "🐟"],
+      "levels": [
+        { "range": [1, 4], "ask": "more" },
+        { "range": [2, 6], "ask": "more" },
+        { "range": [2, 8], "ask": "either" }
+      ]
+    },
+    {
+      "id": "math.add.within5",
+      "title": "Adding to 5",
+      "ageBand": "4-5",
+      "prerequisites": ["math.count.1-10"],
+      "framework": "CCSS.MATH.K.OA.A.1",
+      "activityType": "add",
+      "items": ["🍎", "🐥", "⭐"],
+      "levels": [
+        { "sumMax": 4, "optionCount": 3 },
+        { "sumMax": 5, "optionCount": 4 },
+        { "sumMax": 5, "optionCount": 5 }
+      ]
+    }
+  ]
+}

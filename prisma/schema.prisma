@@ -1,0 +1,55 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Profile {
+  id          String       @id @default(cuid())
+  name        String
+  // Age stored in months so the engine can reason about the 2–3 vs ~5 bands precisely.
+  ageMonths   Int
+  avatar      String       @default("🐣")
+  createdAt   DateTime     @default(now())
+  updatedAt   DateTime     @updatedAt
+  skillStates SkillState[]
+  attempts    Attempt[]
+}
+
+model SkillState {
+  id            String   @id @default(cuid())
+  profile       Profile  @relation(fields: [profileId], references: [id], onDelete: Cascade)
+  profileId     String
+  skillId       String
+  // not-started | learning | mastered
+  status        String   @default("learning")
+  // 1..maxLevel difficulty within the skill
+  difficulty    Int      @default(1)
+  totalAttempts Int      @default(0)
+  totalCorrect  Int      @default(0)
+  // Rolling window of the last few results (1 = correct, 0 = incorrect), most recent last.
+  recentResults Int[]    @default([])
+  masteredAt    DateTime?
+  updatedAt     DateTime @updatedAt
+
+  @@unique([profileId, skillId])
+  @@index([profileId])
+}
+
+model Attempt {
+  id         String   @id @default(cuid())
+  profile    Profile  @relation(fields: [profileId], references: [id], onDelete: Cascade)
+  profileId  String
+  skillId    String
+  difficulty Int
+  correct    Boolean
+  // Seconds spent on the question, for time-on-task in the parent dashboard.
+  timeMs     Int      @default(0)
+  createdAt  DateTime @default(now())
+
+  @@index([profileId])
+  @@index([profileId, skillId])
+}
